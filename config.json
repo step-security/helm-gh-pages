@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "stefanprodan/helm-gh-pages",
+    "synced_tag": "v1.7.0",
+    "synced_commit": "0ad2bb377311d61ac04ad9eb6f252fb68e207260",
+    "archived": false
+  }
+}
